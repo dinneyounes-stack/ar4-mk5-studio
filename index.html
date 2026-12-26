@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f17" />
+    <title>AR4-MK5 Studio — 6-DOF Robotic Arm Kinematics &amp; Pick-and-Place Simulator</title>
+    <meta
+      name="description"
+      content="Interactive browser-based 6-DOF AR4-MK5 robotic arm simulator featuring Standard DH Forward Kinematics, adaptive DLS Inverse Kinematics, 6x6 Jacobian singularity analysis, Web Worker Monte Carlo workspace clouds, swappable EOAT, and live AZERTY/QWERTY teleoperation."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="AR4-MK5 Studio — 6-DOF Robotic Arm Kinematics &amp; Workcell Simulator"
+    />
+    <meta
+      property="og:description"
+      content="Verify FK, adaptive DLS IK, Yoshikawa manipulability, 30k-point reachable workspace envelopes, automated Pick &amp; Place cycles, and live teleop with real compressed AR4-MK5 CAD meshes in the browser."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="AR4-MK5 Studio — 6-DOF Robotic Arm Kinematics &amp; Workcell Simulator"
+    />
+    <meta
+      name="twitter:description"
+      content="Real AR4-MK5 CAD digital twin with Standard DH FK, adaptive DLS IK, Jacobian singularities, swappable EOAT, and live Pick &amp; Place physics."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0f17' stroke='%231e293b' stroke-width='1.5'/%3E%3Cpath d='M6.5 25h19' stroke='%23475569' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M11 25v-5.5l6.8-7.2 6.2 3.2-1.8 4.2' stroke='%2338bdf8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='11' cy='19.5' r='2.3' fill='%230b0f17' stroke='%2338bdf8' stroke-width='1.8'/%3E%3Ccircle cx='17.8' cy='12.3' r='2.3' fill='%230b0f17' stroke='%23fbbf24' stroke-width='1.8'/%3E%3Ccircle cx='24' cy='15.5' r='2.1' fill='%230b0f17' stroke='%2310b981' stroke-width='1.8'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0b0f17] text-slate-100 antialiased overflow-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
